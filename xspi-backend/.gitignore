@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local state — never commit these
+.env
+*.db
+*.db-journal
+*.sqlite*
+
+# Editors
+.vscode/
+.idea/
